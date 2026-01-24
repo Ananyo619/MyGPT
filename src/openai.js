@@ -1,5 +1,5 @@
 const { Configuration, OpenAIApi } = require('openai');
-const configuration = new Configuration({ apiKey:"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"});
+const configuration = new Configuration({ apiKey: process.env.REACT_APP_OPENAI_API_KEY });
 const openai = new OpenAIApi(configuration);
 
 export async function sendMsgToOpenAI(message) {
